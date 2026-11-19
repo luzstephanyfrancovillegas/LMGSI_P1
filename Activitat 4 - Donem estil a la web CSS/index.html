@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cerca de pel·lícules i informació sobre elles.">
+	<title>The Movie Database (TMDB)</title>
+    <link rel="icon" href="images/icon.png" type="image/png">
+    <link rel="stylesheet" href="css/estils.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" title="TMDB"><img src="images/logo.svg" alt="TMDB" height="25"></a>
+            <ul>
+                <li><a href="index.html">Buscador</a></li>
+                <li><a href="contacte.html">Contacte</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="buscador">
+            <h1>BUSCA UNA PEL·LÍCULA</h1>
+            <p>Milions de títols, un sol cercador.</p>
+            <form method="get" action="https://www.themoviedb.org/search">
+                <input type="search" id="query" name="query" placeholder="Cerca una pel·lícula, per exemple «Dune»..."><button type="submit">Cercar</button>
+            </form>
+        </section>
+
+        <Section class="pelicules">
+            <h2>Resultats</h2>
+            <div class="resultats">
+                <article class="targeta">
+                    <img src="images/dune.jpg" alt="Dune: Part Two" width="150">
+                        <h3>Dune: Part Two</h3>
+                        <p>2024</p>
+                </article>
+
+                <article class="targeta">
+                        <img src="images/rings.jpg" alt="The Lord of the Rings: The Two Towers" width="150">
+                        <h3>The Lord of the Rings: The Two Towers</h3>
+                        <p>2002</p>
+                </article>
+
+                <article class="targeta">
+                    <img src="images/spider.jpg" alt="Spider-Man: Brand New Day" width="150">
+                    <h3>Spider-Man: Brand New Day</h3>
+                    <p>2026</p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 The Movie Database - Maqueta de disseny</p>
+    </footer>
+</body>
+</html>
